@@ -1,6 +1,5 @@
 # Olá! 👋, Eu sou Iago Cavalcanti
 
-**`Estudante de programação`**
 🚀  Estudante de programação | Python & SQL   
 🇧🇷 Brasil, Pernambuco
 
